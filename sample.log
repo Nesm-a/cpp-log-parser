@@ -1,0 +1,3 @@
+2026-11-29 10:15:02 [INFO] db: started
+2026-11-29 10:16:40 [ERROR] net: timeout
+2026-11-29 11:05:00 [WARN] db: slow query
